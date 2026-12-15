@@ -139,3 +139,7 @@ A transit simulation that models urban bus routes using doubly, circular, and si
 <p align="center">
   <i>Building, learning, and improving — one project at a time.</i>
 </p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/omar001225-hue/omar001225-hue/output/github-contribution-grid-snake.svg" />
+</p>
