@@ -1,0 +1,65 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="340" viewBox="0 0 850 340">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="2.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect width="850" height="340" rx="14" fill="url(#bg)" stroke="#30363d"/>
+
+  <!-- Terminal title bar -->
+  <path d="M14 0 H836 Q850 0 850 14 V48 H0 V14 Q0 0 14 0Z" fill="#161b22"/>
+  <circle cx="25" cy="24" r="6" fill="#ff5f56"/>
+  <circle cx="47" cy="24" r="6" fill="#ffbd2e"/>
+  <circle cx="69" cy="24" r="6" fill="#27c93f"/>
+  <text x="425" y="29" text-anchor="middle"
+        fill="#8b949e" font-family="monospace" font-size="13">
+    omar@dev: ~
+  </text>
+
+  <!-- Terminal content -->
+  <g font-family="monospace" font-size="16">
+    <text x="28" y="88" fill="#3fb950">
+      omar@dev:~$ whoami
+    </text>
+    <text x="28" y="116" fill="#c9d1d9" opacity="0">
+      <animate attributeName="opacity" from="0" to="1" begin="1s" dur="0.5s" fill="freeze"/>
+      CS Student | Backend Developer
+    </text>
+
+    <text x="28" y="158" fill="#3fb950" opacity="0">
+      <animate attributeName="opacity" from="0" to="1" begin="2.5s" dur="0.5s" fill="freeze"/>
+      omar@dev:~$ cat tech-stack.txt
+    </text>
+    <text x="28" y="186" fill="#58a6ff" opacity="0">
+      <animate attributeName="opacity" from="0" to="1" begin="3.5s" dur="0.5s" fill="freeze"/>
+      Python  FastAPI  PostgreSQL  Docker
+    </text>
+
+    <text x="28" y="228" fill="#3fb950" opacity="0">
+      <animate attributeName="opacity" from="0" to="1" begin="5s" dur="0.5s" fill="freeze"/>
+      omar@dev:~$ git status
+    </text>
+    <text x="28" y="256" fill="#c9d1d9" opacity="0">
+      <animate attributeName="opacity" from="0" to="1" begin="6s" dur="0.5s" fill="freeze"/>
+      Building, learning, and shipping.
+    </text>
+
+    <text x="28" y="300" fill="#3fb950" opacity="0">
+      <animate attributeName="opacity" from="0" to="1" begin="7s" dur="0.5s" fill="freeze"/>
+      omar@dev:~$
+    </text>
+    <rect x="145" y="285" width="9" height="18" fill="#3fb950" filter="url(#glow)" opacity="0">
+      <animate attributeName="opacity" values="0;1;0" dur="1s" repeatCount="indefinite" begin="7s"/>
+    </rect>
+  </g>
+</svg>
