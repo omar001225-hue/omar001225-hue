@@ -112,7 +112,7 @@ A transit simulation that models urban bus routes using doubly, circular, and si
 | --------------------------------------------------------------------------------- | -------------------------------------------------------- | -------- |
 | [FastAPI Backend API](https://github.com/omar001225-hue/FastAPI-backend-api)      | CRUD REST API with validation and Swagger documentation. | Python   |
 | [Polite Web Scraper](https://github.com/omar001225-hue/Polite-web-scraper)        | Web scraping project.                                    | Python   |
-| [NADRA Backend Module](https://github.com/omar001225-hue/Nadra-backend-module)    | Backend-focused project.                                 | Python   |
+| [Queue-Monetoring-backend-module](https://github.com/omar001225-hue/Nadra-backend-module)    | Backend-focused project.                                 | Python   |
 | [Student Hashmap](https://github.com/omar001225-hue/Student-Hashmap)              | Hash map implementation using C++.                       | C++      |
 | [Dijkstra Pathfinder](https://github.com/omar001225-hue/Dijkstra-Pathfinder)      | Pathfinding project based on Dijkstra's algorithm.       | C++      |
 | [Flight Booking System](https://github.com/omar001225-hue/Flight-Booking-system-) | Flight booking system using PHP and MySQL.               | PHP      |
