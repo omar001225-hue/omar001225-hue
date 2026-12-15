@@ -111,18 +111,30 @@ A transit simulation that models urban bus routes using doubly, circular, and si
 
 ## 📊 GitHub Statistics
 
-\<p align="center">   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=omar001225-hue&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=omar001225-hue\&show_icons=true\&theme=tokyonight\&hide_border=true)" />   \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=omar001225-hue&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=omar001225-hue\&layout=compact\&theme=tokyonight\&hide_border=true)" /> \</p>
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=omar001225-hue&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=omar001225-hue&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
 
-\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=omar001225-hue&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=omar001225-hue\&theme=tokyonight\&hide_border=true)" /> \</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=omar001225-hue&theme=tokyonight&hide_border=true" />
+</p>
 
 ---
 
 ## 🤝 Connect With Me
 
-\<p align="left">   \<a href="[https://www.linkedin.com/in/muhammed-omar-339175286/](https://www.linkedin.com/in/muhammed-omar-339175286/)">     \<img src="[https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a>   \<a href="[https://github.com/omar001225-hue](https://github.com/omar001225-hue)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a> \</p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/muhammed-omar-339175286/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://github.com/omar001225-hue">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
 
 ---
 
-\<p align="center">
-&#x20; \<i>Building, learning, and improving — one project at a time.\</i>
-\</p>
+<p align="center">
+  <i>Building, learning, and improving — one project at a time.</i>
+</p>
