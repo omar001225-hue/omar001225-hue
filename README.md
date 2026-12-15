@@ -12,6 +12,10 @@ I enjoy exploring how software works behind the scenes — from databases and au
 - 📍 Pakistan
 
 ---
+<p align="center">
+  <img src="./assets/terminal.svg" width="700" alt="Animated terminal" />
+</p>
+---
 
 ## 🛠️ Tech Stack
 
