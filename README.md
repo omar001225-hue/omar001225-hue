@@ -13,7 +13,7 @@ I enjoy exploring how software works behind the scenes — from databases and au
 
 ---
 <p align="center">
-  <img src="./assets/terminal.svg" width="700" alt="Animated terminal" />
+  <img src="./asssets/terminal.svg" width="700" alt="Animated terminal" />
 </p>
 ---
 
